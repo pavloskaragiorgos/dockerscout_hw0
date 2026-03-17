@@ -8,7 +8,7 @@ on:
         docker_image:
           description: 'The Docker image to scan'
           required: true
-          default: 'atlassian/default-image:5'
+          default: 'mageia:latest'
 
 # env:
 #   REGISTRY: ghcr.io
