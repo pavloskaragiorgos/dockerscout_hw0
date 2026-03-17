@@ -8,7 +8,7 @@ on:
         docker_image:
           description: 'The Docker image to scan'
           required: true
-          default: 'grafana/grafana-oss:latest-ubuntu'
+          default: 'couchbase:latest'
 
 # env:
 #   REGISTRY: ghcr.io
