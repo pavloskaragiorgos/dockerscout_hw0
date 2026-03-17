@@ -8,7 +8,7 @@ on:
         docker_image:
           description: 'The Docker image to scan'
           required: true
-          default: 'mageia:latest'
+          default: 'grafana/grafana-oss:latest-ubuntu'
 
 # env:
 #   REGISTRY: ghcr.io
